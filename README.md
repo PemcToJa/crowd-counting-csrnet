@@ -184,10 +184,10 @@ Zamiast macierzy pomyłek (niewłaściwej dla regresji), zastosowano:
 Poniżej pokazano przykładowe zdjęcia tłumu zbitego oraz tłumu bardziej rozrzuconego z strony [unsplash.com](https://unsplash.com/photos/a-large-crowd-of-people-in-a-tennis-court-mhifnbM-leE), wyszukując frazę "a large crowd of people":
 
 Przykład ewaluacji na wybranym zdjęciu tłumu zbitego(part_A) przy użyciu model_for_part_A.keras:
-![img_2.png](img_2.png)
+![img_2.png](scripts/img_2.png)
 
 Przykład ewaluacji na wybranym zdjęciu tłumu rozrzuconego(part_B) przy użyciu model_for_part_B.keras:
-![img_1.png](img_1.png)
+![img_1.png](scripts/img_1.png)
 
 ---
 
