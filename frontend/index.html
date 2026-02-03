@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Crowd Dashboard</title>
+    <link rel="stylesheet" href="/frontend/style.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard">
+        <section class="section selection-area">
+            <div class="section-header">
+                <i class="material-icons">settings_suggest</i>
+                <h2>Wybierz Scenariusz</h2>
+            </div>
+            <div class="model-cards">
+                <div class="model-card" id="card-dense" onclick="setActiveModel('dense')">
+                    <i class="material-icons">groups</i>
+                    <div>
+                        <h3>Tłum Zbity</h3>
+                        <p>Model Part A (Gęste skupiska)</p>
+                    </div>
+                </div>
+                <div class="model-card" id="card-sparse" onclick="setActiveModel('sparse')">
+                    <i class="material-icons">person_search</i>
+                    <div>
+                        <h3>Tłum Rozproszony</h3>
+                        <p>Model Part B (Otwarte przestrzenie)</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="main-grid">
+            <aside class="section control-panel">
+                <div class="section-header">
+                    <i class="material-icons">tune</i>
+                    <h2>Panel Sterowania</h2>
+                </div>
+                <div class="control-group">
+                    <label class="file-label" for="imageInput">
+                        <i class="material-icons">cloud_upload</i> Wybierz Zdjęcie
+                    </label>
+                    <input type="file" id="imageInput" accept="image/*" onchange="previewImage()">
+                </div>
+                <button class="btn-analyze" id="analyzeBtn" onclick="uploadImage()">
+                    <i class="material-icons">analytics</i> Analizuj Zdjęcie
+                </button>
+                <div id="loader" class="loader hidden"></div>
+            </aside>
+
+            <main class="section results-display">
+                <div class="section-header">
+                    <i class="material-icons">visibility</i>
+                    <h2>Podgląd i Wyniki</h2>
+                </div>
+                <div class="results-layout">
+                    <div class="images-container">
+                        <div class="preview-box">
+                            <span class="img-badge">Oryginał</span>
+                            <img id="preview" src="" alt="">
+                            <p id="placeholder-text">Podgląd zdjęcia</p>
+                        </div>
+                        <div class="preview-box">
+                            <span class="img-badge">Mapa Gęstości</span>
+                            <img id="heatmap" src="" alt="">
+                            <p id="heatmap-placeholder">Mapa gęstości</p>
+                        </div>
+                    </div>
+                    <div class="data-box">
+                        <div class="stat-card">
+                            <span class="label">Estymacja:</span>
+                            <span id="countText" class="value">0.00</span>
+                            <span class="unit">osób</span>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <script src="/frontend/script.js"></script>
+</body>
+</html>

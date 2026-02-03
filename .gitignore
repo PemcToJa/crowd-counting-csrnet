@@ -1,0 +1,22 @@
+.venv/
+venv/
+ENV/
+External Libraries/
+Scratches and Consoles/
+.idea/
+
+data/
+
+*.keras
+scripts/model_for_part_A.keras
+scripts/model_for_part_B.keras
+src/api/models/*.keras
+
+__pycache__/
+*.pyc
+.DS_Store
+scripts/img_1.png
+scripts/img_2.png
+
+*.log
+.env
